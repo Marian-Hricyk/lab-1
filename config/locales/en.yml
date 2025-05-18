@@ -1,0 +1,13 @@
+en:
+  layout:
+    title: "Welcome to the Online Pharmacy Store"
+    welcome_message: "Welcome to the Online Pharmacy Store"
+    store_name: "Online Pharmacy Store"
+    toggle_navigation: "Toggle navigation"
+    search: "Search..."
+    catalog: "Catalog"
+    profile: "Profile"
+    logout: "Log Out"
+    login_register_prompt: "Please log in or register"
+    login: "Login"
+    register: "Register"

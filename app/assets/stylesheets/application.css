@@ -1,0 +1,87 @@
+/* app/assets/stylesheets/application.css */
+
+/* Імпортуємо Bootstrap */
+@import "bootstrap";
+
+/* Стилі для кнопок */
+.btn {
+  border-radius: 30px; /* Округлені кути */
+  font-weight: bold; /* Текст жирний */
+  transition: transform 0.2s, background-color 0.3s; /* Плавні анімації */
+  padding: 10px 25px;
+}
+
+.btn-secondary {
+  background-color: #3498db;
+  color: white;
+}
+
+.btn-secondary:hover {
+  background-color: #2980b9;
+  transform: scale(1.05); /* Збільшення кнопки при наведенні */
+}
+
+/* Стилі для таблиці */
+.table-hover tbody tr:hover {
+  background-color: #f0f0f0; /* Світле підсвічування рядків */
+}
+
+.table th, .table td {
+  padding: 15px 20px; /* Збільшені відступи для кращого вигляду */
+  text-align: center;
+}
+
+.table-bordered {
+  border: 1px solid #ddd;
+  border-radius: 10px; /* Округлені кути таблиці */
+}
+
+.table thead {
+  background-color: #f1f1f1;
+  font-weight: bold;
+  color: #333;
+}
+
+.table td {
+  color: #666;
+}
+
+/* Стилі для дій */
+.action-btn {
+  border-radius: 25px;
+  padding: 10px 20px;
+  font-size: 16px;
+  transition: transform 0.2s, background-color 0.3s;
+  text-align: center;
+}
+
+.action-btn.btn-warning {
+  background-color: #f39c12;
+  color: white;
+}
+
+.action-btn.btn-warning:hover {
+  background-color: #e67e22;
+  transform: scale(1.05);
+}
+
+.action-btn.btn-danger {
+  background-color: #e74c3c;
+  color: white;
+}
+
+.action-btn.btn-danger:hover {
+  background-color: #c0392b;
+  transform: scale(1.05);
+}
+
+/* Кнопка назад на головну */
+.btn-back {
+  background-color: #2ecc71;
+  color: white;
+  border-radius: 25px;
+}
+
+.btn-back:hover {
+  background-color: #27ae60;
+}
