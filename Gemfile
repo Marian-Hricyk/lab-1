@@ -30,7 +30,7 @@ group :development, :test do
   # RuboCop
   gem "rubocop-rails-omakase", require: false
   gem "rubocop", "~> 1.75.4", require: false
-  gem "rubocop-rails", "~> 2.15", require: false
+  gem "rubocop-rails", "~> 2.32", require: false
 
   gem "fasterer"
 end
