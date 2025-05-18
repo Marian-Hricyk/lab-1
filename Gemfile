@@ -8,7 +8,7 @@ gem "importmap-rails"
 gem "turbo-rails"
 gem "stimulus-rails"
 gem "jbuilder"
-gem "image_processing", "~> 1.2"
+gem "image_processing", "~> 1.14"
 gem "devise"
 gem "tzinfo-data", platforms: %i[ windows jruby ]
 gem "bootsnap", require: false
